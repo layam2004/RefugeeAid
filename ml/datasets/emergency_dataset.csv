@@ -1,0 +1,679 @@
+text,category,severity,template_id
+A friend traveling with us needs help finding lost belongings after the move,Other,Medium,107
+My neighbor has a badly infected wound that is getting worse,Medical,High,15
+I has a general question about legal aid services available here,Legal,Low,76
+My elderly father is having a severe allergic reaction and can barely breathe,Medical,Critical,4
+My pregnant wife has been sick for two days with a fever and needs to see a doctor,Medical,Medium,17
+Our whole family was robbed violently and is frightened to go back there,Violence,High,60
+My elderly father current shelter flooded and we need somewhere safe immediately,Shelter,High,33
+My sister wants to know which documents are needed for registration,Legal,Low,78
+My elderly father have not eaten anything in three days and are extremely weak,Food,Critical,42
+The child next to me received an urgent legal notice and doesn't understand what to do,Legal,High,70
+My grandmother would like a map of available transport services,Transportation,Low,101
+The child next to me tent was destroyed and we urgently need a replacement place to stay,Shelter,High,35
+My husband has a general question about services available here,Other,Low,110
+My sister fainted suddenly and is disoriented since waking up,Medical,High,16
+My grandmother has been sick for two days with a fever and needs to see a doctor,Medical,Medium,17
+"My baby broke a bone and is in severe pain, we need to reach a hospital",Medical,High,11
+I is trapped in a violent situation right now and needs rescue,Violence,Critical,57
+"I collapsed and is unconscious, please send emergency medical help immediately",Medical,Critical,2
+My neighbor would like information on transport options to the city,Transportation,Medium,97
+My baby missed the last transport and are stuck far from shelter,Transportation,High,94
+My husband have had almost nothing to eat for two days,Food,High,46
+My elderly father would like assistance registering the children for school,Other,Medium,108
+My son is looking for work and has skills in cooking and cleaning,Employment,Medium,84
+I have nowhere to sleep tonight and it is freezing outside with a small child,Shelter,Critical,28
+My neighbor shelter collapsed in the storm and we have nowhere safe to go,Shelter,Critical,31
+"My elderly mother am bleeding heavily and can't stop it, we need a doctor right now",Medical,Critical,0
+My elderly mother were forced out of our tent and have no shelter in this storm,Shelter,Critical,29
+My baby have nowhere to sleep tonight and it is freezing outside with a small child,Shelter,Critical,28
+I would like a general health consultation sometime this week,Medical,Low,26
+A friend traveling with us ran out of food completely and have young children with us,Food,High,45
+My elderly mother current shelter flooded and we need somewhere safe immediately,Shelter,High,33
+A friend traveling with us current shelter flooded and we need somewhere safe immediately,Shelter,High,33
+My pregnant wife have not eaten anything in three days and are extremely weak,Food,Critical,42
+My brother wants to find a job to support the family,Employment,Medium,85
+"My pregnant wife twisted an ankle and it is swelling up, need a clinic nearby",Medical,Medium,18
+My grandmother documents were confiscated and legal status is now at risk,Legal,High,72
+My sister is having a severe allergic reaction and can barely breathe,Medical,Critical,4
+My pregnant wife lost our shelter and need a place to stay tonight urgently,Shelter,High,32
+"My elderly father broke a bone and is in severe pain, we need to reach a hospital",Medical,High,11
+"My neighbor was detained and we don't know our rights, please help immediately",Legal,Critical,68
+My elderly father food supply was stolen and we have nothing left to eat today,Food,High,47
+"My elderly father has no income at all and cannot support the family anymore, desperate for any work",Employment,Critical,79
+My brother would like information about community activities,Other,Low,111
+My daughter is separated from family and needs urgent help reconnecting,Other,High,105
+My elderly mother lost all identification documents and needs help urgently,Other,High,104
+My daughter wants to know how to register with the local job center,Employment,Low,89
+The child next to me disappeared during the crossing and we fear the worst,Other,Critical,103
+My brother needs help finding lost belongings after the move,Other,Medium,107
+The child next to me has been sick for two days with a fever and needs to see a doctor,Medical,Medium,17
+My husband would like information on transport options to the city,Transportation,Medium,97
+"My husband collapsed and is unconscious, please send emergency medical help immediately",Medical,Critical,2
+My son has a general question about services available here,Other,Low,110
+My pregnant wife does not feel safe walking alone at night here,Violence,Medium,62
+My baby would like information about registering with authorities,Legal,Low,77
+My elderly mother need help finding a shelter for the next few weeks,Shelter,Medium,37
+My brother wants to know who to contact for general questions,Other,Low,112
+My husband would like to know where the nearest food distribution point is,Food,Low,51
+The child next to me shelter collapsed in the storm and we have nowhere safe to go,Shelter,Critical,31
+My grandmother would like information on transport options to the city,Transportation,Medium,97
+I wants to know how to register with the local job center,Employment,Low,89
+"I was detained and we don't know our rights, please help immediately",Legal,Critical,68
+My sister would like to register for a weekly food ration,Food,Medium,50
+I lost our shelter and need a place to stay tonight urgently,Shelter,High,32
+Our whole family has a badly infected wound that is getting worse,Medical,High,15
+"My son is in labor and something is going badly wrong, we need a hospital now",Medical,Critical,5
+My daughter is about to be evicted because of unpaid rent and needs a job immediately,Employment,Critical,80
+"I am bleeding heavily and can't stop it, we need a doctor right now",Medical,Critical,0
+My baby current shelter flooded and we need somewhere safe immediately,Shelter,High,33
+The child next to me is trapped in a violent situation right now and needs rescue,Violence,Critical,57
+My husband wants to know which documents are needed for registration,Legal,Low,78
+My baby does not feel safe walking alone at night here,Violence,Medium,62
+My grandmother needs help understanding refugee status documentation,Legal,Medium,73
+The child next to me is curious about food voucher programs available here,Food,Low,53
+My baby were forced out of our tent and have no shelter in this storm,Shelter,Critical,29
+"A friend traveling with us has severe burns all over and is in agony, need urgent care",Medical,Critical,8
+My elderly mother is stranded on the road at night with no way to reach safety,Transportation,Critical,90
+My neighbor was assaulted earlier today and is badly shaken and hurt,Violence,High,58
+My sister has a badly infected wound that is getting worse,Medical,High,15
+"My sister need food assistance for this week, our supplies are running low",Food,Medium,48
+The child next to me overdosed on medication and is barely responsive,Medical,Critical,9
+The child next to me need urgent transport to reach the hospital,Transportation,High,93
+My elderly father has chest pain and is struggling to breathe,Medical,High,12
+My daughter is choking and cannot breathe at all right now,Medical,Critical,7
+My sister overdosed on medication and is barely responsive,Medical,Critical,9
+My sister are sleeping on the street with a newborn baby and no cover,Shelter,Critical,30
+A friend traveling with us is about to be deported tomorrow and needs urgent legal help,Legal,Critical,67
+A friend traveling with us is stranded on the road at night with no way to reach safety,Transportation,Critical,90
+My baby want information about meal programs in the area,Food,Low,52
+My elderly father lost our only source of income this week and urgently need a job,Employment,High,81
+My daughter food supply was stolen and we have nothing left to eat today,Food,High,47
+My baby wants to report a minor dispute with a neighbor,Violence,Low,65
+Our whole family needs help with an asylum application deadline this week,Legal,High,71
+My pregnant wife is about to be deported tomorrow and needs urgent legal help,Legal,Critical,67
+My son would like to schedule a consultation about residency status,Legal,Medium,75
+My elderly mother wants to know the clinic opening hours nearby,Medical,Low,27
+"My baby need food assistance for this week, our supplies are running low",Food,Medium,48
+The child next to me is asking about transport routes in the area,Transportation,Low,100
+My baby is stranded on the road at night with no way to reach safety,Transportation,Critical,90
+My elderly father has a general question about services available here,Other,Low,110
+My elderly father need help finding a shelter for the next few weeks,Shelter,Medium,37
+My baby is stuck in a flooded area and cannot move to safety without transport,Transportation,Critical,92
+My husband current housing is unsafe and we would like to relocate soon,Shelter,Medium,38
+The child next to me is looking for work and has skills in cooking and cleaning,Employment,Medium,84
+A friend traveling with us would like information about shelters available in this area,Shelter,Low,39
+My son disappeared during the crossing and we fear the worst,Other,Critical,103
+My elderly mother has a deep wound that needs stitches soon,Medical,High,13
+My neighbor are looking for a food bank or community kitchen nearby,Food,Medium,49
+I was in a serious accident and is losing a lot of blood,Medical,Critical,3
+Our whole family was in a serious accident and is losing a lot of blood,Medical,Critical,3
+Our whole family needs a follow-up check after a recent illness,Medical,Medium,22
+My elderly father is being harassed and followed and does not feel safe,Violence,High,59
+My neighbor current shelter flooded and we need somewhere safe immediately,Shelter,High,33
+My daughter lost our shelter and need a place to stay tonight urgently,Shelter,High,32
+"My grandmother was detained and we don't know our rights, please help immediately",Legal,Critical,68
+Our whole family lost our shelter and need a place to stay tonight urgently,Shelter,High,32
+I want to know how to apply for permanent housing later on,Shelter,Low,41
+My neighbor wants guidance on the visa renewal process,Legal,Medium,74
+My brother overdosed on medication and is barely responsive,Medical,Critical,9
+Our whole family would like a map of available transport services,Transportation,Low,101
+My elderly father ran out of food completely and have young children with us,Food,High,45
+The child next to me wants to know the bus schedule to the nearest town,Transportation,Low,99
+My grandmother is about to be evicted because of unpaid rent and needs a job immediately,Employment,Critical,80
+My husband wants to know the cost of transport to the nearest town,Transportation,Medium,98
+My pregnant wife wants guidance on the visa renewal process,Legal,Medium,74
+My son was suddenly fired and needs new work as soon as possible,Employment,High,83
+My neighbor phone and all contacts were lost and we cannot reach relatives,Other,High,106
+Someone is trying to break into where my elderly father are staying and we are scared for our lives,Violence,Critical,55
+My grandmother does not feel safe walking alone at night here,Violence,Medium,62
+Our whole family vehicle broke down in a dangerous area and we need help now,Transportation,Critical,91
+My daughter would like information about job training programs,Employment,Low,87
+Our whole family has a rash that keeps spreading and is worried about it,Medical,Medium,21
+Our whole family wants to know who to contact for general questions,Other,Low,112
+"My elderly mother twisted an ankle and it is swelling up, need a clinic nearby",Medical,Medium,18
+My sister current housing is unsafe and we would like to relocate soon,Shelter,Medium,38
+Someone is trying to break into where a friend traveling with us are staying and we are scared for our lives,Violence,Critical,55
+My daughter would like advice on personal safety in this area,Violence,Low,64
+My baby had a heated confrontation with another resident and feels unsafe now,Violence,Medium,63
+Our whole family wants to know which documents are needed for registration,Legal,Low,78
+"My elderly mother has no income at all and cannot support the family anymore, desperate for any work",Employment,Critical,79
+My husband has a general question about legal aid services available here,Legal,Low,76
+I needs help understanding refugee status documentation,Legal,Medium,73
+A friend traveling with us need urgent transport to reach the hospital,Transportation,High,93
+The child next to me would like help preparing a resume for job applications,Employment,Medium,86
+"My grandmother baby has had nothing to eat since yesterday, we urgently need food",Food,Critical,43
+My daughter would like a general health consultation sometime this week,Medical,Low,26
+My brother are looking for a food bank or community kitchen nearby,Food,Medium,49
+The child next to me wants to know the cost of transport to the nearest town,Transportation,Medium,98
+My grandmother is severely dehydrated and getting weaker by the hour,Medical,High,14
+"The child next to me broke a bone and is in severe pain, we need to reach a hospital",Medical,High,11
+My pregnant wife current housing is unsafe and we would like to relocate soon,Shelter,Medium,38
+My elderly mother would like information on transport options to the city,Transportation,Medium,97
+My elderly father would like help preparing a resume for job applications,Employment,Medium,86
+My brother would like information about shelters available in this area,Shelter,Low,39
+My brother has a general question about services available here,Other,Low,110
+"A friend traveling with us is missing and we have not heard from them since yesterday, we are extremely worried",Other,Critical,102
+"Our whole family are staying in a temporary place but it is overcrowded, need alternative housing",Shelter,Medium,36
+My baby needs a follow-up check after a recent illness,Medical,Medium,22
+My grandmother would like a general health consultation sometime this week,Medical,Low,26
+My son lost our only source of income this week and urgently need a job,Employment,High,81
+The child next to me is having a severe allergic reaction and can barely breathe,Medical,Critical,4
+The child next to me is being attacked right now and needs help immediately,Violence,Critical,54
+My daughter disappeared during the crossing and we fear the worst,Other,Critical,103
+Our whole family is stranded on the road at night with no way to reach safety,Transportation,Critical,90
+"Our whole family is in labor and something is going badly wrong, we need a hospital now",Medical,Critical,5
+My daughter is having a heart attack and is not breathing properly,Medical,Critical,1
+My elderly father has a rash that keeps spreading and is worried about it,Medical,Medium,21
+My sister shelter collapsed in the storm and we have nowhere safe to go,Shelter,Critical,31
+My pregnant wife wants to know the clinic opening hours nearby,Medical,Low,27
+My neighbor were forced out of our tent and have no shelter in this storm,Shelter,Critical,29
+My neighbor is curious what job opportunities exist in this area,Employment,Low,88
+My grandmother has a bad cough and cold that isn't improving,Medical,Medium,20
+My pregnant wife has a deep wound that needs stitches soon,Medical,High,13
+My sister is having a heart attack and is not breathing properly,Medical,Critical,1
+I has been sick for two days with a fever and needs to see a doctor,Medical,Medium,17
+My sister documents were confiscated and legal status is now at risk,Legal,High,72
+My elderly father wants to find a job to support the family,Employment,Medium,85
+"My neighbor needs a routine checkup, is there a clinic nearby",Medical,Low,24
+"Our whole family are looking for a long-term housing option, not urgent",Shelter,Low,40
+Our whole family lost our only source of income this week and urgently need a job,Employment,High,81
+I have had almost nothing to eat for two days,Food,High,46
+My elderly father wants to know the cost of transport to the nearest town,Transportation,Medium,98
+"My elderly father baby has had nothing to eat since yesterday, we urgently need food",Food,Critical,43
+My husband want information about meal programs in the area,Food,Low,52
+My baby tent was destroyed and we urgently need a replacement place to stay,Shelter,High,35
+My sister is asking about transport routes in the area,Transportation,Low,100
+My husband would like a map of available transport services,Transportation,Low,101
+My grandmother wants to know the cost of transport to the nearest town,Transportation,Medium,98
+My daughter are looking for a food bank or community kitchen nearby,Food,Medium,49
+My baby needs medicine for a chronic condition and we ran out,Medical,Medium,19
+My grandmother is curious what job opportunities exist in this area,Employment,Low,88
+The child next to me has a bad cough and cold that isn't improving,Medical,Medium,20
+"My elderly father is missing and we have not heard from them since yesterday, we are extremely worried",Other,Critical,102
+"My husband needs a routine checkup, is there a clinic nearby",Medical,Low,24
+My baby phone and all contacts were lost and we cannot reach relatives,Other,High,106
+The child next to me missed the last transport and are stuck far from shelter,Transportation,High,94
+"My brother baby has had nothing to eat since yesterday, we urgently need food",Food,Critical,43
+My grandmother is being attacked right now and needs help immediately,Violence,Critical,54
+My daughter is looking for work and has skills in cooking and cleaning,Employment,Medium,84
+"My daughter broke a bone and is in severe pain, we need to reach a hospital",Medical,High,11
+My neighbor ran out of food completely and have young children with us,Food,High,45
+My elderly mother is severely dehydrated and getting weaker by the hour,Medical,High,14
+"My elderly mother are staying in a temporary place but it is overcrowded, need alternative housing",Shelter,Medium,36
+A friend traveling with us lost our shelter and need a place to stay tonight urgently,Shelter,High,32
+My son is stranded on the road at night with no way to reach safety,Transportation,Critical,90
+"My baby collapsed and is unconscious, please send emergency medical help immediately",Medical,Critical,2
+"I is in labor and something is going badly wrong, we need a hospital now",Medical,Critical,5
+I shelter collapsed in the storm and we have nowhere safe to go,Shelter,Critical,31
+I would like to know where the nearest food distribution point is,Food,Low,51
+Our whole family wants advice on where to get basic first aid supplies,Medical,Low,25
+"My pregnant wife has severe burns all over and is in agony, need urgent care",Medical,Critical,8
+A friend traveling with us wants to know how to register with the local job center,Employment,Low,89
+My sister wants to report a minor dispute with a neighbor,Violence,Low,65
+My daughter would like information about shelters available in this area,Shelter,Low,39
+My elderly father needs help with an asylum application deadline this week,Legal,High,71
+My grandmother has a very high fever and has been vomiting for hours,Medical,High,10
+My husband has a bad cough and cold that isn't improving,Medical,Medium,20
+A friend traveling with us lost our only source of income this week and urgently need a job,Employment,High,81
+My pregnant wife would like information on transport options to the city,Transportation,Medium,97
+I was robbed violently and is frightened to go back there,Violence,High,60
+"I broke a bone and is in severe pain, we need to reach a hospital",Medical,High,11
+My elderly father would like information about community activities,Other,Low,111
+My neighbor would like a map of available transport services,Transportation,Low,101
+My daughter has chest pain and is struggling to breathe,Medical,High,12
+Our whole family are sleeping on the street with a newborn baby and no cover,Shelter,Critical,30
+My son phone and all contacts were lost and we cannot reach relatives,Other,High,106
+"My elderly mother was stabbed and is bleeding badly, we need urgent medical attention",Medical,Critical,6
+The child next to me would like information about registering with authorities,Legal,Low,77
+My baby are starving and have no food left at all for the children,Food,Critical,44
+"The child next to me was detained and we don't know our rights, please help immediately",Legal,Critical,68
+My grandmother wants to know who to contact for general questions,Other,Low,112
+My neighbor wants to find a job to support the family,Employment,Medium,85
+My brother tent was destroyed and we urgently need a replacement place to stay,Shelter,High,35
+My daughter overdosed on medication and is barely responsive,Medical,Critical,9
+My neighbor has a court hearing in a few hours and has no legal representation,Legal,Critical,69
+My elderly father want information about meal programs in the area,Food,Low,52
+My daughter was robbed violently and is frightened to go back there,Violence,High,60
+"The child next to me am bleeding heavily and can't stop it, we need a doctor right now",Medical,Critical,0
+A friend traveling with us needs help understanding refugee status documentation,Legal,Medium,73
+My grandmother wants help finding a language class to attend,Other,Medium,109
+"My son was stabbed and is bleeding badly, we need urgent medical attention",Medical,Critical,6
+My husband is looking for work and has skills in cooking and cleaning,Employment,Medium,84
+My son wants guidance on the visa renewal process,Legal,Medium,74
+My grandmother have no way to reach the clinic before it closes and it is urgent,Transportation,High,95
+My grandmother has been receiving threats from someone in the camp,Violence,Medium,61
+I would like information about registering with authorities,Legal,Low,77
+My elderly father needs help finding lost belongings after the move,Other,Medium,107
+Our whole family have no way to reach the clinic before it closes and it is urgent,Transportation,High,95
+I wants to know which documents are needed for registration,Legal,Low,78
+The child next to me had a heated confrontation with another resident and feels unsafe now,Violence,Medium,63
+My son is about to be deported tomorrow and needs urgent legal help,Legal,Critical,67
+"My daughter twisted an ankle and it is swelling up, need a clinic nearby",Medical,Medium,18
+My elderly mother has chest pain and is struggling to breathe,Medical,High,12
+My neighbor would like information about shelters available in this area,Shelter,Low,39
+My elderly mother would like information about the security patrol schedule,Violence,Low,66
+My baby received an urgent legal notice and doesn't understand what to do,Legal,High,70
+My brother is being attacked right now and needs help immediately,Violence,Critical,54
+The child next to me vehicle broke down in a dangerous area and we need help now,Transportation,Critical,91
+My elderly father would like information about the security patrol schedule,Violence,Low,66
+My son wants help finding a language class to attend,Other,Medium,109
+My baby have not eaten anything in three days and are extremely weak,Food,Critical,42
+My son are sleeping on the street with a newborn baby and no cover,Shelter,Critical,30
+My brother fainted suddenly and is disoriented since waking up,Medical,High,16
+My elderly mother would like information about job training programs,Employment,Low,87
+My elderly mother is separated from family and needs urgent help reconnecting,Other,High,105
+My husband needs help finding lost belongings after the move,Other,Medium,107
+"My grandmother am bleeding heavily and can't stop it, we need a doctor right now",Medical,Critical,0
+"My son baby has had nothing to eat since yesterday, we urgently need food",Food,Critical,43
+My daughter needs help understanding refugee status documentation,Legal,Medium,73
+My baby overdosed on medication and is barely responsive,Medical,Critical,9
+My elderly father would like to know where the nearest food distribution point is,Food,Low,51
+My daughter would like information about the security patrol schedule,Violence,Low,66
+My pregnant wife wants to know how to register with the local job center,Employment,Low,89
+My baby is choking and cannot breathe at all right now,Medical,Critical,7
+My neighbor is being threatened with a weapon right now,Violence,Critical,56
+My elderly father was in a serious accident and is losing a lot of blood,Medical,Critical,3
+My sister would like information about the security patrol schedule,Violence,Low,66
+My elderly mother is curious about food voucher programs available here,Food,Low,53
+My baby have no way to reach the clinic before it closes and it is urgent,Transportation,High,95
+My neighbor tent was destroyed and we urgently need a replacement place to stay,Shelter,High,35
+My elderly mother have nowhere to sleep tonight and it is freezing outside with a small child,Shelter,Critical,28
+Our whole family would like assistance registering the children for school,Other,Medium,108
+My elderly mother need help arranging transport to the registration center,Transportation,Medium,96
+My baby wants to know the clinic opening hours nearby,Medical,Low,27
+My son have nowhere to sleep tonight and it is freezing outside with a small child,Shelter,Critical,28
+My daughter was assaulted earlier today and is badly shaken and hurt,Violence,High,58
+My daughter were forced out of our tent and have no shelter in this storm,Shelter,Critical,29
+The child next to me is being threatened with a weapon right now,Violence,Critical,56
+My daughter would like to register for a weekly food ration,Food,Medium,50
+My elderly father wants to report a minor dispute with a neighbor,Violence,Low,65
+My sister missed the last transport and are stuck far from shelter,Transportation,High,94
+My son has a badly infected wound that is getting worse,Medical,High,15
+My neighbor has a minor headache and would like to know where a pharmacy is,Medical,Low,23
+My elderly mother does not feel safe walking alone at night here,Violence,Medium,62
+My sister would like information about community activities,Other,Low,111
+My son is trapped in a violent situation right now and needs rescue,Violence,Critical,57
+My daughter is severely dehydrated and getting weaker by the hour,Medical,High,14
+My pregnant wife vehicle broke down in a dangerous area and we need help now,Transportation,Critical,91
+My neighbor wants to report a minor dispute with a neighbor,Violence,Low,65
+My son needs a follow-up check after a recent illness,Medical,Medium,22
+My grandmother is having a heart attack and is not breathing properly,Medical,Critical,1
+My neighbor would like to register for a weekly food ration,Food,Medium,50
+My son are looking for a food bank or community kitchen nearby,Food,Medium,49
+My neighbor wants to know who to contact for general questions,Other,Low,112
+My husband is choking and cannot breathe at all right now,Medical,Critical,7
+"Our whole family collapsed and is unconscious, please send emergency medical help immediately",Medical,Critical,2
+My sister would like to schedule a consultation about residency status,Legal,Medium,75
+My grandmother wants to know the clinic opening hours nearby,Medical,Low,27
+"My husband are staying in a temporary place but it is overcrowded, need alternative housing",Shelter,Medium,36
+My daughter have no way to reach the clinic before it closes and it is urgent,Transportation,High,95
+A friend traveling with us would like to know where the nearest food distribution point is,Food,Low,51
+The child next to me need help arranging transport to the registration center,Transportation,Medium,96
+My sister is being threatened with a weapon right now,Violence,Critical,56
+My daughter have not eaten anything in three days and are extremely weak,Food,Critical,42
+My elderly mother is curious what job opportunities exist in this area,Employment,Low,88
+My sister have not eaten anything in three days and are extremely weak,Food,Critical,42
+My brother has a minor headache and would like to know where a pharmacy is,Medical,Low,23
+My daughter have been without proper shelter for three days now,Shelter,High,34
+My neighbor would like advice on personal safety in this area,Violence,Low,64
+My pregnant wife would like information about shelters available in this area,Shelter,Low,39
+My elderly father phone and all contacts were lost and we cannot reach relatives,Other,High,106
+A friend traveling with us disappeared during the crossing and we fear the worst,Other,Critical,103
+My brother would like assistance registering the children for school,Other,Medium,108
+A friend traveling with us has been unemployed for a long time and savings are gone,Employment,High,82
+I was assaulted earlier today and is badly shaken and hurt,Violence,High,58
+My sister would like a general health consultation sometime this week,Medical,Low,26
+My pregnant wife is severely dehydrated and getting weaker by the hour,Medical,High,14
+My husband has been receiving threats from someone in the camp,Violence,Medium,61
+My pregnant wife is being threatened with a weapon right now,Violence,Critical,56
+My neighbor has chest pain and is struggling to breathe,Medical,High,12
+My elderly father needs a follow-up check after a recent illness,Medical,Medium,22
+Our whole family lost all identification documents and needs help urgently,Other,High,104
+My sister need urgent transport to reach the hospital,Transportation,High,93
+My husband wants help finding a language class to attend,Other,Medium,109
+"My brother is missing and we have not heard from them since yesterday, we are extremely worried",Other,Critical,102
+My son would like information about registering with authorities,Legal,Low,77
+My elderly father fainted suddenly and is disoriented since waking up,Medical,High,16
+My pregnant wife has been receiving threats from someone in the camp,Violence,Medium,61
+My sister received an urgent legal notice and doesn't understand what to do,Legal,High,70
+My grandmother lost all identification documents and needs help urgently,Other,High,104
+My brother needs medicine for a chronic condition and we ran out,Medical,Medium,19
+"The child next to me was stabbed and is bleeding badly, we need urgent medical attention",Medical,Critical,6
+My sister has a general question about legal aid services available here,Legal,Low,76
+My baby documents were confiscated and legal status is now at risk,Legal,High,72
+"My baby needs a routine checkup, is there a clinic nearby",Medical,Low,24
+My brother would like to schedule a consultation about residency status,Legal,Medium,75
+"The child next to me collapsed and is unconscious, please send emergency medical help immediately",Medical,Critical,2
+My daughter has a court hearing in a few hours and has no legal representation,Legal,Critical,69
+My daughter is stuck in a flooded area and cannot move to safety without transport,Transportation,Critical,92
+I would like to register for a weekly food ration,Food,Medium,50
+My elderly father does not feel safe walking alone at night here,Violence,Medium,62
+The child next to me have been without proper shelter for three days now,Shelter,High,34
+"My daughter am bleeding heavily and can't stop it, we need a doctor right now",Medical,Critical,0
+My grandmother has a court hearing in a few hours and has no legal representation,Legal,Critical,69
+"My pregnant wife was stabbed and is bleeding badly, we need urgent medical attention",Medical,Critical,6
+I food supply was stolen and we have nothing left to eat today,Food,High,47
+My grandmother would like information about job training programs,Employment,Low,87
+My brother has a bad cough and cold that isn't improving,Medical,Medium,20
+My grandmother has a deep wound that needs stitches soon,Medical,High,13
+My pregnant wife need help arranging transport to the registration center,Transportation,Medium,96
+I phone and all contacts were lost and we cannot reach relatives,Other,High,106
+My pregnant wife needs a follow-up check after a recent illness,Medical,Medium,22
+A friend traveling with us wants to find a job to support the family,Employment,Medium,85
+My baby is curious about food voucher programs available here,Food,Low,53
+My elderly father has been sick for two days with a fever and needs to see a doctor,Medical,Medium,17
+"My baby has severe burns all over and is in agony, need urgent care",Medical,Critical,8
+My brother want information about meal programs in the area,Food,Low,52
+"My elderly father is in labor and something is going badly wrong, we need a hospital now",Medical,Critical,5
+My son want information about meal programs in the area,Food,Low,52
+"My brother need food assistance for this week, our supplies are running low",Food,Medium,48
+My son would like information about community activities,Other,Low,111
+Our whole family needs help finding lost belongings after the move,Other,Medium,107
+My neighbor documents were confiscated and legal status is now at risk,Legal,High,72
+A friend traveling with us wants advice on where to get basic first aid supplies,Medical,Low,25
+My baby need help finding a shelter for the next few weeks,Shelter,Medium,37
+A friend traveling with us current housing is unsafe and we would like to relocate soon,Shelter,Medium,38
+My brother lost our shelter and need a place to stay tonight urgently,Shelter,High,32
+My brother are starving and have no food left at all for the children,Food,Critical,44
+Our whole family needs medicine for a chronic condition and we ran out,Medical,Medium,19
+I want information about meal programs in the area,Food,Low,52
+My elderly mother documents were confiscated and legal status is now at risk,Legal,High,72
+My son would like to know where the nearest food distribution point is,Food,Low,51
+My son tent was destroyed and we urgently need a replacement place to stay,Shelter,High,35
+I would like help preparing a resume for job applications,Employment,Medium,86
+My sister has a very high fever and has been vomiting for hours,Medical,High,10
+The child next to me has a rash that keeps spreading and is worried about it,Medical,Medium,21
+My neighbor has been unemployed for a long time and savings are gone,Employment,High,82
+My sister wants advice on where to get basic first aid supplies,Medical,Low,25
+"My elderly father need food assistance for this week, our supplies are running low",Food,Medium,48
+My baby has chest pain and is struggling to breathe,Medical,High,12
+My sister need help arranging transport to the registration center,Transportation,Medium,96
+My baby has a court hearing in a few hours and has no legal representation,Legal,Critical,69
+My son was assaulted earlier today and is badly shaken and hurt,Violence,High,58
+My brother is curious about food voucher programs available here,Food,Low,53
+My elderly mother are looking for a food bank or community kitchen nearby,Food,Medium,49
+"My husband was stabbed and is bleeding badly, we need urgent medical attention",Medical,Critical,6
+"My sister was detained and we don't know our rights, please help immediately",Legal,Critical,68
+Our whole family have been without proper shelter for three days now,Shelter,High,34
+"My elderly mother is in labor and something is going badly wrong, we need a hospital now",Medical,Critical,5
+My husband overdosed on medication and is barely responsive,Medical,Critical,9
+My pregnant wife have no way to reach the clinic before it closes and it is urgent,Transportation,High,95
+My elderly father missed the last transport and are stuck far from shelter,Transportation,High,94
+My elderly father is stuck in a flooded area and cannot move to safety without transport,Transportation,Critical,92
+A friend traveling with us wants guidance on the visa renewal process,Legal,Medium,74
+The child next to me wants to find a job to support the family,Employment,Medium,85
+My neighbor disappeared during the crossing and we fear the worst,Other,Critical,103
+"The child next to me are looking for a long-term housing option, not urgent",Shelter,Low,40
+My elderly father wants help finding a language class to attend,Other,Medium,109
+"My son needs a routine checkup, is there a clinic nearby",Medical,Low,24
+"My husband need food assistance for this week, our supplies are running low",Food,Medium,48
+My sister wants to know who to contact for general questions,Other,Low,112
+"My elderly mother has severe burns all over and is in agony, need urgent care",Medical,Critical,8
+My baby is about to be evicted because of unpaid rent and needs a job immediately,Employment,Critical,80
+My pregnant wife would like advice on personal safety in this area,Violence,Low,64
+A friend traveling with us is being attacked right now and needs help immediately,Violence,Critical,54
+My daughter received an urgent legal notice and doesn't understand what to do,Legal,High,70
+My husband is being harassed and followed and does not feel safe,Violence,High,59
+"Our whole family needs a routine checkup, is there a clinic nearby",Medical,Low,24
+My pregnant wife would like information about registering with authorities,Legal,Low,77
+I is asking about transport routes in the area,Transportation,Low,100
+My neighbor was in a serious accident and is losing a lot of blood,Medical,Critical,3
+My daughter has a minor headache and would like to know where a pharmacy is,Medical,Low,23
+My pregnant wife has a very high fever and has been vomiting for hours,Medical,High,10
+My daughter ran out of food completely and have young children with us,Food,High,45
+A friend traveling with us was robbed violently and is frightened to go back there,Violence,High,60
+My son is having a heart attack and is not breathing properly,Medical,Critical,1
+My baby would like assistance registering the children for school,Other,Medium,108
+My grandmother has a badly infected wound that is getting worse,Medical,High,15
+My elderly father are sleeping on the street with a newborn baby and no cover,Shelter,Critical,30
+The child next to me needs medicine for a chronic condition and we ran out,Medical,Medium,19
+My husband wants advice on where to get basic first aid supplies,Medical,Low,25
+My grandmother fainted suddenly and is disoriented since waking up,Medical,High,16
+My elderly mother needs help with an asylum application deadline this week,Legal,High,71
+My son wants to know the bus schedule to the nearest town,Transportation,Low,99
+"My grandmother needs a routine checkup, is there a clinic nearby",Medical,Low,24
+My elderly father was suddenly fired and needs new work as soon as possible,Employment,High,83
+My elderly father are starving and have no food left at all for the children,Food,Critical,44
+My pregnant wife lost all identification documents and needs help urgently,Other,High,104
+A friend traveling with us would like to register for a weekly food ration,Food,Medium,50
+My grandmother wants to know how to register with the local job center,Employment,Low,89
+My pregnant wife was suddenly fired and needs new work as soon as possible,Employment,High,83
+My daughter want to know how to apply for permanent housing later on,Shelter,Low,41
+My elderly mother had a heated confrontation with another resident and feels unsafe now,Violence,Medium,63
+My elderly mother need urgent transport to reach the hospital,Transportation,High,93
+My elderly mother would like to schedule a consultation about residency status,Legal,Medium,75
+My elderly father has a badly infected wound that is getting worse,Medical,High,15
+My daughter would like information about community activities,Other,Low,111
+Our whole family wants to report a minor dispute with a neighbor,Violence,Low,65
+My pregnant wife would like information about job training programs,Employment,Low,87
+My son had a heated confrontation with another resident and feels unsafe now,Violence,Medium,63
+The child next to me wants to know who to contact for general questions,Other,Low,112
+A friend traveling with us would like a general health consultation sometime this week,Medical,Low,26
+My elderly mother fainted suddenly and is disoriented since waking up,Medical,High,16
+My neighbor has been receiving threats from someone in the camp,Violence,Medium,61
+My elderly mother has a very high fever and has been vomiting for hours,Medical,High,10
+My elderly father needs medicine for a chronic condition and we ran out,Medical,Medium,19
+My sister has a rash that keeps spreading and is worried about it,Medical,Medium,21
+My neighbor is separated from family and needs urgent help reconnecting,Other,High,105
+My elderly mother wants to know the bus schedule to the nearest town,Transportation,Low,99
+My brother current housing is unsafe and we would like to relocate soon,Shelter,Medium,38
+My grandmother was suddenly fired and needs new work as soon as possible,Employment,High,83
+My pregnant wife is curious what job opportunities exist in this area,Employment,Low,88
+A friend traveling with us would like a map of available transport services,Transportation,Low,101
+My daughter wants help finding a language class to attend,Other,Medium,109
+My grandmother had a heated confrontation with another resident and feels unsafe now,Violence,Medium,63
+"My son are staying in a temporary place but it is overcrowded, need alternative housing",Shelter,Medium,36
+My son were forced out of our tent and have no shelter in this storm,Shelter,Critical,29
+My husband ran out of food completely and have young children with us,Food,High,45
+My sister has a general question about services available here,Other,Low,110
+"My sister are looking for a long-term housing option, not urgent",Shelter,Low,40
+My son shelter collapsed in the storm and we have nowhere safe to go,Shelter,Critical,31
+My elderly father are looking for a food bank or community kitchen nearby,Food,Medium,49
+My baby is being threatened with a weapon right now,Violence,Critical,56
+My sister is curious what job opportunities exist in this area,Employment,Low,88
+My elderly mother has a bad cough and cold that isn't improving,Medical,Medium,20
+My daughter is being harassed and followed and does not feel safe,Violence,High,59
+My neighbor have been without proper shelter for three days now,Shelter,High,34
+"My elderly father twisted an ankle and it is swelling up, need a clinic nearby",Medical,Medium,18
+My daughter wants advice on where to get basic first aid supplies,Medical,Low,25
+The child next to me is choking and cannot breathe at all right now,Medical,Critical,7
+The child next to me is having a heart attack and is not breathing properly,Medical,Critical,1
+My brother is about to be deported tomorrow and needs urgent legal help,Legal,Critical,67
+My daughter need help arranging transport to the registration center,Transportation,Medium,96
+My elderly father would like information about job training programs,Employment,Low,87
+My neighbor was robbed violently and is frightened to go back there,Violence,High,60
+My husband would like information about job training programs,Employment,Low,87
+"My elderly father are looking for a long-term housing option, not urgent",Shelter,Low,40
+Our whole family was assaulted earlier today and is badly shaken and hurt,Violence,High,58
+My son has been unemployed for a long time and savings are gone,Employment,High,82
+My elderly mother would like help preparing a resume for job applications,Employment,Medium,86
+I wants to find a job to support the family,Employment,Medium,85
+My baby want to know how to apply for permanent housing later on,Shelter,Low,41
+My brother have been without proper shelter for three days now,Shelter,High,34
+Our whole family has been receiving threats from someone in the camp,Violence,Medium,61
+My husband vehicle broke down in a dangerous area and we need help now,Transportation,Critical,91
+My pregnant wife is choking and cannot breathe at all right now,Medical,Critical,7
+My husband fainted suddenly and is disoriented since waking up,Medical,High,16
+My sister is about to be evicted because of unpaid rent and needs a job immediately,Employment,Critical,80
+The child next to me are starving and have no food left at all for the children,Food,Critical,44
+"My elderly father am bleeding heavily and can't stop it, we need a doctor right now",Medical,Critical,0
+My baby would like information on transport options to the city,Transportation,Medium,97
+My grandmother would like assistance registering the children for school,Other,Medium,108
+My elderly mother is looking for work and has skills in cooking and cleaning,Employment,Medium,84
+Our whole family is being harassed and followed and does not feel safe,Violence,High,59
+My sister lost all identification documents and needs help urgently,Other,High,104
+I wants help finding a language class to attend,Other,Medium,109
+My son has a minor headache and would like to know where a pharmacy is,Medical,Low,23
+My sister were forced out of our tent and have no shelter in this storm,Shelter,Critical,29
+My husband needs a follow-up check after a recent illness,Medical,Medium,22
+"Our whole family was detained and we don't know our rights, please help immediately",Legal,Critical,68
+My grandmother are sleeping on the street with a newborn baby and no cover,Shelter,Critical,30
+My sister wants to know how to register with the local job center,Employment,Low,89
+My brother disappeared during the crossing and we fear the worst,Other,Critical,103
+Our whole family wants to know the bus schedule to the nearest town,Transportation,Low,99
+Someone is trying to break into where my elderly mother are staying and we are scared for our lives,Violence,Critical,55
+My neighbor is looking for work and has skills in cooking and cleaning,Employment,Medium,84
+"My baby is missing and we have not heard from them since yesterday, we are extremely worried",Other,Critical,102
+My pregnant wife would like a map of available transport services,Transportation,Low,101
+My sister wants to know the cost of transport to the nearest town,Transportation,Medium,98
+"My pregnant wife has no income at all and cannot support the family anymore, desperate for any work",Employment,Critical,79
+My grandmother want to know how to apply for permanent housing later on,Shelter,Low,41
+My grandmother has a general question about legal aid services available here,Legal,Low,76
+My pregnant wife food supply was stolen and we have nothing left to eat today,Food,High,47
+My neighbor is severely dehydrated and getting weaker by the hour,Medical,High,14
+My elderly father want to know how to apply for permanent housing later on,Shelter,Low,41
+Someone is trying to break into where my son are staying and we are scared for our lives,Violence,Critical,55
+The child next to me ran out of food completely and have young children with us,Food,High,45
+"My grandmother is missing and we have not heard from them since yesterday, we are extremely worried",Other,Critical,102
+My neighbor missed the last transport and are stuck far from shelter,Transportation,High,94
+My baby has been unemployed for a long time and savings are gone,Employment,High,82
+My pregnant wife have had almost nothing to eat for two days,Food,High,46
+A friend traveling with us are sleeping on the street with a newborn baby and no cover,Shelter,Critical,30
+My elderly mother wants guidance on the visa renewal process,Legal,Medium,74
+My husband have no way to reach the clinic before it closes and it is urgent,Transportation,High,95
+My son wants to know which documents are needed for registration,Legal,Low,78
+My sister has been receiving threats from someone in the camp,Violence,Medium,61
+My husband needs help understanding refugee status documentation,Legal,Medium,73
+"My neighbor twisted an ankle and it is swelling up, need a clinic nearby",Medical,Medium,18
+My husband was suddenly fired and needs new work as soon as possible,Employment,High,83
+My grandmother is separated from family and needs urgent help reconnecting,Other,High,105
+"My daughter collapsed and is unconscious, please send emergency medical help immediately",Medical,Critical,2
+My sister was assaulted earlier today and is badly shaken and hurt,Violence,High,58
+My neighbor would like help preparing a resume for job applications,Employment,Medium,86
+My elderly mother is asking about transport routes in the area,Transportation,Low,100
+My husband had a heated confrontation with another resident and feels unsafe now,Violence,Medium,63
+My husband is asking about transport routes in the area,Transportation,Low,100
+I is stranded on the road at night with no way to reach safety,Transportation,Critical,90
+My grandmother is being harassed and followed and does not feel safe,Violence,High,59
+My neighbor is choking and cannot breathe at all right now,Medical,Critical,7
+My son has a bad cough and cold that isn't improving,Medical,Medium,20
+My daughter would like to know where the nearest food distribution point is,Food,Low,51
+My neighbor has been sick for two days with a fever and needs to see a doctor,Medical,Medium,17
+The child next to me want to know how to apply for permanent housing later on,Shelter,Low,41
+My husband has chest pain and is struggling to breathe,Medical,High,12
+I current shelter flooded and we need somewhere safe immediately,Shelter,High,33
+My sister is about to be deported tomorrow and needs urgent legal help,Legal,Critical,67
+My brother would like advice on personal safety in this area,Violence,Low,64
+I is curious about food voucher programs available here,Food,Low,53
+My grandmother is having a severe allergic reaction and can barely breathe,Medical,Critical,4
+"My husband twisted an ankle and it is swelling up, need a clinic nearby",Medical,Medium,18
+My husband is curious about food voucher programs available here,Food,Low,53
+My daughter wants to know the clinic opening hours nearby,Medical,Low,27
+My grandmother missed the last transport and are stuck far from shelter,Transportation,High,94
+My brother have nowhere to sleep tonight and it is freezing outside with a small child,Shelter,Critical,28
+My neighbor does not feel safe walking alone at night here,Violence,Medium,62
+"My sister baby has had nothing to eat since yesterday, we urgently need food",Food,Critical,43
+"My neighbor has no income at all and cannot support the family anymore, desperate for any work",Employment,Critical,79
+My sister need help finding a shelter for the next few weeks,Shelter,Medium,37
+My pregnant wife needs medicine for a chronic condition and we ran out,Medical,Medium,19
+My pregnant wife is about to be evicted because of unpaid rent and needs a job immediately,Employment,Critical,80
+My neighbor has a rash that keeps spreading and is worried about it,Medical,Medium,21
+My neighbor has a general question about services available here,Other,Low,110
+My daughter needs help finding lost belongings after the move,Other,Medium,107
+A friend traveling with us is separated from family and needs urgent help reconnecting,Other,High,105
+My elderly father have been without proper shelter for three days now,Shelter,High,34
+I would like information about community activities,Other,Low,111
+"My brother is in labor and something is going badly wrong, we need a hospital now",Medical,Critical,5
+"My elderly father was stabbed and is bleeding badly, we need urgent medical attention",Medical,Critical,6
+"My grandmother broke a bone and is in severe pain, we need to reach a hospital",Medical,High,11
+My grandmother current housing is unsafe and we would like to relocate soon,Shelter,Medium,38
+My baby is being harassed and followed and does not feel safe,Violence,High,59
+"I has severe burns all over and is in agony, need urgent care",Medical,Critical,8
+Our whole family is stuck in a flooded area and cannot move to safety without transport,Transportation,Critical,92
+My baby was in a serious accident and is losing a lot of blood,Medical,Critical,3
+My elderly father is about to be evicted because of unpaid rent and needs a job immediately,Employment,Critical,80
+The child next to me has a deep wound that needs stitches soon,Medical,High,13
+"My elderly mother baby has had nothing to eat since yesterday, we urgently need food",Food,Critical,43
+My neighbor needs help with an asylum application deadline this week,Legal,High,71
+The child next to me food supply was stolen and we have nothing left to eat today,Food,High,47
+My grandmother wants to know the bus schedule to the nearest town,Transportation,Low,99
+My sister is trapped in a violent situation right now and needs rescue,Violence,Critical,57
+Someone is trying to break into where I are staying and we are scared for our lives,Violence,Critical,55
+My sister would like information about registering with authorities,Legal,Low,77
+"My sister are staying in a temporary place but it is overcrowded, need alternative housing",Shelter,Medium,36
+Someone is trying to break into where our whole family are staying and we are scared for our lives,Violence,Critical,55
+I would like advice on personal safety in this area,Violence,Low,64
+A friend traveling with us are starving and have no food left at all for the children,Food,Critical,44
+"Our whole family has severe burns all over and is in agony, need urgent care",Medical,Critical,8
+My pregnant wife shelter collapsed in the storm and we have nowhere safe to go,Shelter,Critical,31
+My neighbor wants to know which documents are needed for registration,Legal,Low,78
+My sister has a minor headache and would like to know where a pharmacy is,Medical,Low,23
+My baby needs help understanding refugee status documentation,Legal,Medium,73
+My elderly father is severely dehydrated and getting weaker by the hour,Medical,High,14
+My elderly father is asking about transport routes in the area,Transportation,Low,100
+My grandmother need help arranging transport to the registration center,Transportation,Medium,96
+My elderly mother is about to be deported tomorrow and needs urgent legal help,Legal,Critical,67
+A friend traveling with us is having a severe allergic reaction and can barely breathe,Medical,Critical,4
+My daughter vehicle broke down in a dangerous area and we need help now,Transportation,Critical,91
+My elderly mother has a rash that keeps spreading and is worried about it,Medical,Medium,21
+"A friend traveling with us has no income at all and cannot support the family anymore, desperate for any work",Employment,Critical,79
+My husband have nowhere to sleep tonight and it is freezing outside with a small child,Shelter,Critical,28
+My elderly mother has a court hearing in a few hours and has no legal representation,Legal,Critical,69
+My brother is trapped in a violent situation right now and needs rescue,Violence,Critical,57
+My elderly father is separated from family and needs urgent help reconnecting,Other,High,105
+My husband is having a severe allergic reaction and can barely breathe,Medical,Critical,4
+I has been unemployed for a long time and savings are gone,Employment,High,82
+I wants guidance on the visa renewal process,Legal,Medium,74
+My brother have had almost nothing to eat for two days,Food,High,46
+My neighbor need help finding a shelter for the next few weeks,Shelter,Medium,37
+The child next to me was suddenly fired and needs new work as soon as possible,Employment,High,83
+The child next to me need help finding a shelter for the next few weeks,Shelter,Medium,37
+"My sister is missing and we have not heard from them since yesterday, we are extremely worried",Other,Critical,102
+I need urgent transport to reach the hospital,Transportation,High,93
+My neighbor vehicle broke down in a dangerous area and we need help now,Transportation,Critical,91
+The child next to me needs help with an asylum application deadline this week,Legal,High,71
+My pregnant wife would like information about the security patrol schedule,Violence,Low,66
+My baby would like to register for a weekly food ration,Food,Medium,50
+My elderly father was robbed violently and is frightened to go back there,Violence,High,60
+My elderly father is having a heart attack and is not breathing properly,Medical,Critical,1
+My husband lost our only source of income this week and urgently need a job,Employment,High,81
+My baby would like advice on personal safety in this area,Violence,Low,64
+My son wants to know the cost of transport to the nearest town,Transportation,Medium,98
+My sister was in a serious accident and is losing a lot of blood,Medical,Critical,3
+A friend traveling with us wants to know the bus schedule to the nearest town,Transportation,Low,99
+My son would like information about the security patrol schedule,Violence,Low,66
+My pregnant wife needs help with an asylum application deadline this week,Legal,High,71
+My sister tent was destroyed and we urgently need a replacement place to stay,Shelter,High,35
+Our whole family has a very high fever and has been vomiting for hours,Medical,High,10
+My elderly mother received an urgent legal notice and doesn't understand what to do,Legal,High,70
+"I has no income at all and cannot support the family anymore, desperate for any work",Employment,Critical,79
+My husband is stuck in a flooded area and cannot move to safety without transport,Transportation,Critical,92
+I is being threatened with a weapon right now,Violence,Critical,56
+My son has a court hearing in a few hours and has no legal representation,Legal,Critical,69
+My son received an urgent legal notice and doesn't understand what to do,Legal,High,70
+The child next to me has a very high fever and has been vomiting for hours,Medical,High,10
+"My baby are staying in a temporary place but it is overcrowded, need alternative housing",Shelter,Medium,36
+My elderly mother would like a general health consultation sometime this week,Medical,Low,26
+My daughter wants to report a minor dispute with a neighbor,Violence,Low,65
+My elderly father would like information about shelters available in this area,Shelter,Low,39
+My brother wants advice on where to get basic first aid supplies,Medical,Low,25
+I has a minor headache and would like to know where a pharmacy is,Medical,Low,23
+My son has a deep wound that needs stitches soon,Medical,High,13
+My sister is stuck in a flooded area and cannot move to safety without transport,Transportation,Critical,92
+My sister is being attacked right now and needs help immediately,Violence,Critical,54
+Our whole family is trapped in a violent situation right now and needs rescue,Violence,Critical,57
+A friend traveling with us have had almost nothing to eat for two days,Food,High,46
+"I are looking for a long-term housing option, not urgent",Shelter,Low,40
+"My son need food assistance for this week, our supplies are running low",Food,Medium,48
+My brother has a deep wound that needs stitches soon,Medical,High,13
+My grandmother would like to schedule a consultation about residency status,Legal,Medium,75
+My daughter have had almost nothing to eat for two days,Food,High,46
+"A friend traveling with us are looking for a long-term housing option, not urgent",Shelter,Low,40
+My grandmother phone and all contacts were lost and we cannot reach relatives,Other,High,106
+My husband has been unemployed for a long time and savings are gone,Employment,High,82
+My husband is curious what job opportunities exist in this area,Employment,Low,88
+My husband food supply was stolen and we have nothing left to eat today,Food,High,47
+My husband would like assistance registering the children for school,Other,Medium,108
+I have not eaten anything in three days and are extremely weak,Food,Critical,42
+Our whole family are starving and have no food left at all for the children,Food,Critical,44
+My daughter has a general question about legal aid services available here,Legal,Low,76
+My baby lost our only source of income this week and urgently need a job,Employment,High,81
+My neighbor wants to know the clinic opening hours nearby,Medical,Low,27
+The child next to me has a general question about legal aid services available here,Legal,Low,76
+My husband need urgent transport to reach the hospital,Transportation,High,93
+My brother documents were confiscated and legal status is now at risk,Legal,High,72
+My pregnant wife would like help preparing a resume for job applications,Employment,Medium,86
+My neighbor lost all identification documents and needs help urgently,Other,High,104
+The child next to me would like to schedule a consultation about residency status,Legal,Medium,75
+My husband is being attacked right now and needs help immediately,Violence,Critical,54

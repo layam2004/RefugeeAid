@@ -1,0 +1,85 @@
+import React, { createContext, useContext, useState, useCallback, useMemo, useEffect } from 'react';
+import { translations, LanguageCode, LANGUAGES, RTL_LANGUAGES } from '../i18n/translations';
+
+const STORAGE_KEY = 'appLanguage';
+
+interface LanguageContextType {
+  language: LanguageCode;
+  setLanguage: (lang: LanguageCode) => void;
+  // Dot-path lookup, e.g. t('nav.home'). Falls back to English, then the key itself.
+  t: (path: string) => string;
+  tRaw: <T = unknown>(path: string) => T | undefined;
+}
+
+const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
+
+const VALID_CODES = LANGUAGES.map((l) => l.code);
+
+const getInitialLanguage = (): LanguageCode => {
+  try {
+    const stored = localStorage.getItem(STORAGE_KEY);
+    if (stored && (VALID_CODES as string[]).includes(stored)) return stored as LanguageCode;
+  } catch { /* localStorage unavailable — default to English */ }
+  return 'en';
+};
+
+const lookupRaw = (obj: unknown, path: string[]): unknown => {
+  let cur: unknown = obj;
+  for (const key of path) {
+    if (cur && typeof cur === 'object' && key in (cur as Record<string, unknown>)) {
+      cur = (cur as Record<string, unknown>)[key];
+    } else {
+      return undefined;
+    }
+  }
+  return cur;
+};
+
+const lookup = (obj: unknown, path: string[]): string | undefined => {
+  const val = lookupRaw(obj, path);
+  return typeof val === 'string' ? val : undefined;
+};
+
+export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const [language, setLanguageState] = useState<LanguageCode>(getInitialLanguage);
+
+  const setLanguage = useCallback((lang: LanguageCode) => {
+    setLanguageState(lang);
+    try { localStorage.setItem(STORAGE_KEY, lang); } catch { /* ignore */ }
+  }, []);
+
+  // Urdu is RTL — flip document direction so text/layout mirror correctly.
+  // Also keep document.title synced with the selected language so the browser
+  // tab title translates too (e.g. English <-> Mandarin Chinese).
+  useEffect(() => {
+    document.documentElement.dir = RTL_LANGUAGES.includes(language) ? 'rtl' : 'ltr';
+    document.documentElement.lang = language;
+    const titleLookup = lookup(translations[language], ['brand', 'pageTitle']) ?? lookup(translations.en, ['brand', 'pageTitle']);
+    if (titleLookup) document.title = titleLookup;
+  }, [language]);
+
+  const t = useCallback((path: string): string => {
+    const parts = path.split('.');
+    return (
+      lookup(translations[language], parts) ??
+      lookup(translations.en, parts) ??
+      path
+    );
+  }, [language]);
+
+  const tRaw = useCallback(<T = unknown>(path: string): T | undefined => {
+    const parts = path.split('.');
+    const val = lookupRaw(translations[language], parts) ?? lookupRaw(translations.en, parts);
+    return val as T | undefined;
+  }, [language]);
+
+  const value = useMemo(() => ({ language, setLanguage, t, tRaw }), [language, setLanguage, t, tRaw]);
+
+  return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
+};
+
+export const useLanguage = (): LanguageContextType => {
+  const ctx = useContext(LanguageContext);
+  if (!ctx) throw new Error('useLanguage must be used within LanguageProvider');
+  return ctx;
+};
